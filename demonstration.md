@@ -1,3 +1,3 @@
-<img width="2560" height="1440" alt="Demo 1" src="https://github.com/user-attachments/assets/4dfd2970-072d-4563-b9da-338087e8f6a2" />
+<img width="1920" height="1243" alt="Demo1" src="https://github.com/user-attachments/assets/463b8eeb-e688-4e02-b142-00c74426dab5" />
 
-<img width="2560" height="1440" alt="Demo2" src="https://github.com/user-attachments/assets/40273d69-9e9f-4b05-8d98-700564ce1671" />
+<img width="1920" height="1243" alt="Demo2" src="https://github.com/user-attachments/assets/6792c320-818d-4c1f-937c-287eededcfa5" />
