@@ -1,5 +1,3 @@
-### Project Structure
+# Project Structure
 
-## 22
-
-# 11
+## server.js     Express backend and Vision API integration
