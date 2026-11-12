@@ -35,3 +35,20 @@ The backend creates an ImageAnnotatorClient and calls its labelDetection() metho
 After receiving the response, the backend extracts each label's description and confidence score. The scores are then converted into percentages and sorted in descending order.
 
 The app then uses views/results.ejs to generate a HTML page showing the labels, confidence percentages, and visual progress bars.
+
+# Deployment to Google App Engine
+
+1. Google Cloud Configuration
+
+Created a new Google cloud project: Group6ExerciseSaaS
+Then enable Google Cloud Vision API. Make sure billing is enabled and delete old projects if more storage is needed.
+
+2. App Engine Configuration
+
+We created an app.yaml configuration specifying the nodejs24 runtime.
+The Express application uses the port supplied by the environment, allowing Google App Engine to start the server.
+
+3. Deployment
+
+We used Google Cloud CLI to deploy our application with the command: gcloud app deploy
+After deployment, use: gcloud app browse
