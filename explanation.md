@@ -50,5 +50,5 @@ The Express application uses the port supplied by the environment, allowing Goog
 
 3. Deployment
 
-We used Google Cloud CLI to deploy our application with the command: gcloud app deploy
+We used Google Cloud CLI to deploy our application with the command: gcloud app deploy.
 After deployment, use: gcloud app browse
