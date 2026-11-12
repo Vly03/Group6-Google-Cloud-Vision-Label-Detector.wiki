@@ -40,7 +40,7 @@ The app then uses views/results.ejs to generate a HTML page showing the labels, 
 
 1. Google Cloud Configuration
 
-Created a new Google cloud project: Group6ExerciseSaaS
+Create a new Google cloud project: Group6ExerciseSaaS
 Then enable Google Cloud Vision API. Make sure billing is enabled and delete old projects if more storage is needed.
 
 2. App Engine Configuration
