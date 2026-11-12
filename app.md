@@ -1,1 +1,1 @@
-(https://group6exercisesaas.uw.r.appspot.com/)
+https://group6exercisesaas.uw.r.appspot.com/
